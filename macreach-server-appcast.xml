@@ -6,24 +6,25 @@
         <description>MacReach Server Updates</description>
         <language>en</language>
         <item>
-            <title>MacReach Server 1.1</title>
-            <pubDate>Tue, 27 May 2026 00:00:00 +0000</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <title>MacReach Server 1.2.0</title>
+            <pubDate>Sat, 26 Dec 2026 12:03:17 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
             <description><![CDATA[
-                <h2>MacReach Server 1.1</h2>
-                <ul>
-                    <li>Real-time play/pause status for Apple Music, Spotify, and supported web players</li>
-                    <li>Mac system metrics: CPU, memory, and uptime</li>
-                    <li>Active app indicator</li>
-                    <li>Improved connection stability</li>
-                </ul>
+            <h2>MacReach Server 1.2.0</h2>
+            <ul>
+                <li>Secure device pairing and connections</li>
+                <li>Remote Desktop support</li>
+                <li>Remote mouse and keyboard control</li>
+                <li>Automatic launch at login</li>
+                <li>Compatibility with previous MacReach clients</li>
+            </ul>
             ]]></description>
             <enclosure
                 url="https://macreach.asoftlabs.app/MacReach-Server.dmg"
-                sparkle:edSignature="ndzoPNqzkW1q4vNuCvE+UFVNle0Y6j9gXxHGc2H7BTQTX32l8h0qwXGPf4v3QKsGOLzT64st4+dd81zUHuu1DQ=="
-                length="3137804"
+                sparkle:edSignature="lLiAvYP6GQC1sRIRpETZXMtK1fM/qkVaknL5OnJCyVgh1wbYMziQAlc4VLX70xe0S/xONRbVyH6jxQjMp2TDCQ=="
+                length="8299869"
                 type="application/octet-stream"
             />
         </item>
